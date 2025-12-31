@@ -1,0 +1,8 @@
+Colonne,Type de donnée,Identifiante ?,Finalité,Base légale,Durée conservation,Mesure à prendre
+user_id,Identifiant technique,OUI,Suivi des préférences utilisateur,Consentement,6 mois après dernière activité,Pseudonymisation (hash SHA-256)
+email,Donnée personnelle identifiante,OUI,Communication (marketing/SAV),Consentement,Jusqu'à désinscription newsletter,Pseudonymisation OU suppression
+age,Donnée démographique,NON,Recommandations par tranche d'age,Intérêt légitime,6 mois après dernière activité,Agrégation en tranches d'age
+category_viewed,Donnée comportementale,NON,Personnalisation des recommandations,Intérêt légitime,6 mois après dernière activité,Conservation OK
+product_clicked,Donnée comportementale,NON,Analyse comportementale,Intérêt légitime,6 mois après dernière activité,Conservation OK
+timestamp,Donnée technique,NON,Horodatage des actions,Intérêt légitime,6 mois après dernière activité,Conservation OK
+session_id,Identifiant de session,OUI (indirectement),Regroupement des actions d'une session,Intérêt légitime,24 heures,Pseudonymisation

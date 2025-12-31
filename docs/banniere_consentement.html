@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Bannière de Consentement RGPD</title>
+    <style>
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.3);
+            z-index: 9999;
+            font-family: Arial, sans-serif;
+        }
+        .cookie-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        .cookie-text {
+            flex: 1;
+        }
+        .cookie-text h3 {
+            margin: 0 0 10px 0;
+            font-size: 18px;
+        }
+        .cookie-text p {
+            margin: 0;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        .cookie-buttons {
+            display: flex;
+            gap: 10px;
+        }
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: bold;
+            transition: opacity 0.3s;
+        }
+        .btn:hover {
+            opacity: 0.8;
+        }
+        .btn-accept {
+            background-color: #27ae60;
+            color: white;
+        }
+        .btn-refuse {
+            background-color: #e74c3c;
+            color: white;
+        }
+        .btn-settings {
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cookie-banner" id="cookieBanner">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                <h3> Nous respectons votre vie privée</h3>
+                <p>
+                    Nous utilisons vos données de navigation pour personnaliser vos recommandations de produits. 
+                    Vos données sont <strong>pseudonymisées</strong> et conservées <strong>6 mois maximum</strong>.
+                    <br>
+                    <a href="politique_confidentialite.txt" style="color: #3498db;">En savoir plus</a>
+                </p>
+            </div>
+            <div class="cookie-buttons">
+                <button class="btn btn-accept" onclick="acceptCookies()">✓ Accepter</button>
+                <button class="btn btn-refuse" onclick="refuseCookies()">✗ Refuser</button>
+                <button class="btn btn-settings" onclick="openSettings()">⚙ Paramétrer</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function acceptCookies() {
+            console.log("Consentement accepté");
+            document.getElementById('cookieBanner').style.display = 'none';
+            // Logique de tracking ici
+        }
+
+        function refuseCookies() {
+            console.log("Consentement refusé");
+            document.getElementById('cookieBanner').style.display = 'none';
+            // Désactiver le tracking
+        }
+
+        function openSettings() {
+            console.log("Ouverture des paramètres");
+            // Ouvrir un modal de paramètres détaillés
+            alert("Panneau de paramètres (à implémenter)");
+        }
+    </script>
+
+</body>
+</html>

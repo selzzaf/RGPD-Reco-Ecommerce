@@ -1,0 +1,6 @@
+Risque,Description,Impact RGPD,Gravité,Mesure corrective
+Réidentification des utilisateurs,Les emails et user_id permettent d'identifier directement les personnes,Violation art. 5.1.f (sécurité) et art. 32,ÉLEVÉE,Pseudonymisation par hash SHA-256
+Conservation excessive des données,Aucune limite de durée de conservation définie dans les données,Violation art. 5.1.e (limitation de conservation),MOYENNE,Politique de rétention : suppression après 6 mois
+Profilage sans consentement explicite,Utilisation de l'âge exact pour un ciblage précis,Violation art. 22 (profilage),MOYENNE,"Agrégation en tranches d'âge (18-25, 26-35, 36-50, 50+)"
+Absence de mécanisme de suppression,Pas de processus automatique de suppression des données périmées,Violation art. 5.1.e,ÉLEVÉE,Script automatique de purge des données > 6 mois
+Traçabilité complète du comportement,Combinaison session_id + timestamp = reconstitution totale du parcours,Violation art. 5.1.c (minimisation),MOYENNE,Pseudonymisation du session_id

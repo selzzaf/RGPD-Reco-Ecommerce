@@ -1,0 +1,45 @@
+POLITIQUE DE CONFIDENTIALITÉ
+Système de Recommandation E-commerce
+
+Dernière mise à jour : 27 décembre 2025
+
+1. DONNÉES COLLECTÉES
+Nous collectons les données suivantes lors de votre navigation :
+    - Catégories de produits consultées
+    - Produits sur lesquels vous avez cliqué
+    - Horodatage de vos actions
+    - Tranche d'âge (agrégée : 18-25, 26-35, 36-50, 50+)
+    - Identifiants techniques pseudonymisés
+
+2. FINALITÉS DU TRAITEMENT
+    - Personnalisation des recommandations de produits
+    - Amélioration de votre expérience utilisateur
+    - Analyses statistiques anonymes
+
+3. BASE LÉGALE
+Intérêt légitime : amélioration de nos services
+
+4. DURÉE DE CONSERVATION
+Vos données sont conservées pendant 6 mois après votre dernière visite.
+Au-delà, elles sont automatiquement supprimées.
+
+5. MESURES DE SÉCURITÉ
+    - Pseudonymisation des identifiants (hash SHA-256)
+    - Agrégation des données démographiques
+    - Chiffrement des données en base
+
+6. VOS DROITS (RGPD)
+Vous disposez des droits suivants :
+    - Droit d'accès à vos données
+    - Droit de rectification
+    - Droit à l'effacement (« droit à l'oubli »)
+    - Droit d'opposition au traitement
+    - Droit à la portabilité
+
+
+
+7. CONTACT
+    nasrihiba20@gmail.com 
+    azzouziasmae3@gmail.com
+    afroukhsalma0@gmail.com
+
